@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/CiVdL8u4Thg7XgUMA">
+  <a href="https://share.google/RD3FrFzACurT5mDHp">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -90,7 +90,7 @@ Most resume tools are bloated SaaS apps with hidden paywalls. **This guide walks
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/CiVdL8u4Thg7XgUMA">
+  <a href="https://share.google/RD3FrFzACurT5mDHp">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -240,7 +240,7 @@ Yes — best support.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/CiVdL8u4Thg7XgUMA">
+  <a href="https://share.google/RD3FrFzACurT5mDHp">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
